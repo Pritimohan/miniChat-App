@@ -36,10 +36,25 @@ Supports **multiple users**, **private rooms**, **message history**, **typing in
 chat-app/
 │
 ├── backend/
-│   ├── server.mjs       # Express + Socket.io backend
-│   ├── models/          # Mongoose schemas
-│   ├── package.json
-│   └── .env             # Environment variables
+│ ├── db/
+│ └── connectionDb.js # Database connection configuration
+│
+├── models/
+│ └── messageModel.js # Mongoose schema/model for chat messages
+│
+├── node_modules/ # Installed npm dependencies
+│
+├── routers/
+│ └── messageRouter.js # Express router for message-related routes
+│
+├── socketIo/
+│ └── socketIo.js # Socket.io event handling (real-time communication)
+│
+├── .env # Environment variables
+├── .gitignore # Git ignore rules
+├── app.js # Main Express app setup
+├── package.json # Project dependencies and scripts
+├── package-lock.json # Dependency lock file            # Environment variables
 │
 ├── frontend/
 │   ├── src/
